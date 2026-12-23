@@ -321,11 +321,11 @@ Do not use network observations to make unsupported identity or location claims.
 | Information | Details |
 |---|---|
 | Project | NEXTRACE |
-| Version | 1.0 |
+| Version | 3.0 |
 | Author | Farelouzy |
 | Language | Python |
 | Interface | ANSI Terminal |
-| Platforms | Linux / Android Termux |
+| Platforms | Linux |
 
 ---
 

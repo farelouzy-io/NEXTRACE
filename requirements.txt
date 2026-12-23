@@ -1,0 +1,8 @@
+# NEXTRACE v1.0
+# Python >= 3.8
+#
+# External Python dependencies: None
+# Uses Python standard library.
+#
+# System dependency:
+# iproute2 (recommended)

@@ -333,4 +333,4 @@ Do not use network observations to make unsupported identity or location claims.
 
 For educational and authorized network analysis purposes.
 
-Copyright (c) Farelouzy. All rights reserved.
+Copyright © Farelouzy. All rights reserved.
